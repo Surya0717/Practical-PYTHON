@@ -1,10 +1,11 @@
-n =5
-matrix = [[0]*n for i in range(n)]
+n=4
 
-edges = [(0,1), (1,2)]
+matrix=[[0]*n for i in range(n)]
 
-for (i,j) in edges:
-    matrix[i][j] = 1
+edge={(1,2),(2,3)}
+
+for (i,j) in edge:
+    matrix[i][j]=1
 
 for row in matrix:
     print(row)

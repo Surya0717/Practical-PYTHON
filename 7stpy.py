@@ -1,4 +1,4 @@
-edges = {(0,1), (1,2), (2,0),(7,8),(8,9)}
+edge={(1,2),(3,4)}
 
-print("Edges:", len(edges))
-print("2 * edges:", 2 * len(edges))
+print("TOTAL EDGES:-",len(edge))
+print("HANDHAKING LEMMA:-",2*len(edge))

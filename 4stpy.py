@@ -1,8 +1,7 @@
 A={1,2,3}
-B={4,5,6}
+B={5,6,7}
 
-product=[(p,q) for p in A for q in B]
+product=[(a,b) for a in A for b in B]
+
 print("PRODUCT:-",product)
 print("CARDIANALITY:-",len(product))
-
-
